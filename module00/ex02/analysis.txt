@@ -1,22 +1,22 @@
 1. NOTICE PERIOD IN THE LEASE
-Three (3) months (Article 6.1 of the lease).
+Three (3) months (lease, Article 6.1).
 
 2. REDUCED NOTICE PERIOD
 - Possible: yes, one month
-- Reason(s): the flat is in Light City, a high-demand rental area; and my employer, Lumio, is relocating me to Magrathea.
-- Article(s) of the Housing Code: L-213 1° and its appendix, and L-213 2°. Under L-210, the lease cannot override these rights. I must state the reason and send proof with the letter.
+- Reason(s): 1) The flat is in Light City, which is listed as a high-demand rental area. 2) My employer, Lumio, is relocating me to Magrathea. One reason is enough. I must state it in the letter and attach proof, otherwise the three months apply.
+- Article(s) of the Housing Code: L-213, 1° and 2°, and the appendix. L-210 says the lease cannot override these rights.
 
 3. EARLIEST DEPARTURE
 - Letter sent: today
 - Estimated receipt by the landlord: in 3 days
 - Earliest possible departure: in 1 month and 3 days (about 34 days)
 - Compatible with the move in 5 weeks: yes
-- Explanation: the notice period starts when the landlord receives the letter (L-214). 5 weeks is 35 days, so it works, but only just. If the letter arrives more than 4 days from now, I would pay a little extra rent.
+- Explanation: The notice starts the day the landlord receives the letter (L-214), not the day I send it. 3 days + 1 month = about 34 days, and I move in 35 days. I only owe rent during the notice period (L-215).
 
 4. FORBIDDEN CLAUSES
 | Lease clause (article) | What it says | Housing Code article that forbids it |
 |------------------------|--------------|--------------------------------------|
 | Article 4.1 | Rent must be paid only by direct debit | L-220 a) |
-| Article 4.2 | Penalty of 10% of the rent per week of late payment | L-220 b) |
+| Article 4.2 | Penalty of 10% of the rent per week of delay | L-220 b) |
 | Article 7.3 | Insurance only with Vogon Insurance | L-220 d) |
-| Article 7.5 | All pets are forbidden | L-220 c) (only dangerous species may be banned) |
+| Article 7.5 | All pets are forbidden | L-220 c) |
