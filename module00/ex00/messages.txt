@@ -1,0 +1,7 @@
+MESSAGE 1
+- Tool used: Claude
+- Original prompt: write me an email for my boss
+- Result: The AI guessed that I wanted to ask for time off. It gave me a generic template full of blanks, with nothing about the move.
+- Improved prompt: I am a project manager at Lumio, a 40-person company that makes lamps. Our headquarters is moving from Light City to the planet Magrathea, and I am moving there with my family in 5 weeks. Write an email to my manager, Marek, asking: the exact date and time of the move, what each employee has to prepare, and which costs the company covers. Use a polite, friendly tone and a maximum of 120 words. Include a subject line and put the questions in a numbered list. Do not invent any information.
+- Result: I got a short, friendly email to Marek with a subject line and my 3 questions in a numbered list. I only had to add my name.
+- What made the difference: I told the AI who I am, what I wanted to ask, and the tone, length and format, so it did not have to guess.
