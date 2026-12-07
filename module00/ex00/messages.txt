@@ -5,3 +5,19 @@ MESSAGE 1
 - Improved prompt: I am a project manager at Lumio, a 40-person company that makes lamps. Our headquarters is moving from Light City to the planet Magrathea, and I am moving there with my family in 5 weeks. Write an email to my manager, Marek, asking: the exact date and time of the move, what each employee has to prepare, and which costs the company covers. Use a polite, friendly tone and a maximum of 120 words. Include a subject line and put the questions in a numbered list. Do not invent any information.
 - Result: I got a short, friendly email to Marek with a subject line and my 3 questions in a numbered list. I only had to add my name.
 - What made the difference: I told the AI who I am, what I wanted to ask, and the tone, length and format, so it did not have to guess.
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt: dinner idea
+- Result: The AI suggested oven-roasted lemon garlic chicken with potatoes. It takes about 55 minutes, needs an oven, and does not say how many people it serves or what it costs.
+- Improved prompt: I live with my partner and our 2 children, aged 9 and 6. We are packing to move house, so I have little time and most of my kitchen equipment is in boxes. Suggest one dinner for 4 people that children will like. It must take 20 minutes maximum, use only one pan, and cost less than 10 JOD. Give me the ingredients with quantities, then the recipe in 5 short steps.
+- Result: I got a one-pan cheesy tomato pasta for 4 people, ready in 20 minutes for about 5 JOD, with exact quantities and 5 short steps.
+- What made the difference: I told the AI who is eating and gave it my limits (time, equipment and budget), so the dinner fits my real situation.                                                   
+
+MESSAGE 3
+- Tool used: Claude
+- Original prompt: explain pensions
+- Result: The AI gave a long explanation for adults about three kinds of pension, with investment figures and difficult terms like "defined benefit". A 9-year-old would not understand it.
+- Improved prompt: My 9-year-old child is asking why their grandmother doesn't work any more but still gets money. Explain pensions in a way a 9-year-old can understand. Use simple words, a warm tone and one example from everyday life, such as a piggy bank. Maximum 100 words. End with a short question to check that they understood.
+- Result: I got a short, warm explanation that compares a pension to a giant shared piggy bank, with a question at the end to check understanding.
+- What made the difference: I told the AI that the explanation was for a 9-year-old and asked for simple words, an everyday example and a short length.                                                                                                                                                                                                                                                                                                                                                                      
