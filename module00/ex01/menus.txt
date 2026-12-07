@@ -1,59 +1,54 @@
 FOOD SPOTTED IN THE FRIDGE
-- Dairy and eggs: Skyr, cream cheese (St Moret), Activia yogurt, milk, eggs
-- Meat: packaged meat (exact type unclear)
-- Vegetables: lettuce, leafy greens, grated carrots, whole carrots, cherry tomatoes, red pepper, green pepper
-- Fruit: strawberries, oranges, green/yellow fruit (probably apples or plums)
-- Ready-made food: mixed salads, packaged sandwiches or bread, small tubs of salad or dip, olives, yellow cubes (fruit or cheese)
-- Sauces and jars: mustard, ketchup, mayonnaise, dressing, jams, pickles, other unidentified jars
-- Drinks: orange juice, Coca-Cola, water, sparkling water, bottles that look like wine, almond milk (CONTAINS NUTS)
+- Dairy: skyr, St Moret cream cheese, milk, Activia yogurt, white bottle (probably milk)
+- Almond milk (Alpro "Amande") - CONTAINS NUTS
+- Eggs (about 4 visible)
+- Vegetables: cherry tomatoes, lettuce/salad leaves, grated carrots, whole carrots, red pepper, green pepper
+- Fruit: strawberries, oranges, apples or similar fruit
+- Sauces: ketchup, mustard, mayonnaise (probable), dressing, jams
+- Drinks: orange juice, cola, still and sparkling water, bottles (probably wine)
+- Unclear: packaged meat, packaged sandwiches or cheese, olives or grapes, prepared salads, unlabelled jars
 
 DINNERS FOR THE NEXT 5 DAYS
-Family tastes (invented): the children love pasta, eggs and wraps. Nobody likes spicy food. We eat fruit for dessert.
-
 | Day   | Dish | People | Fridge items used | Preparation time |
 |-------|------|--------|-------------------|------------------|
-| Day 1 | Creamy tomato pasta with meat, mixed salad, strawberries with Skyr | 4 | Packaged meat, cream cheese, mixed salad, strawberries, Skyr | 25 min |
-| Day 2 | Cheese and vegetable omelette with toast | 4 | Eggs, milk, leafy greens, cherry tomatoes | 20 min |
-| Day 3 | Nut-free chicken and pepper rice, fresh oranges | 5 | Red pepper, green pepper, half the whole carrots, oranges | 30 min |
-| Day 4 | Tuna wraps with crunchy vegetables | 4 | Lettuce, grated carrots, olives, mayonnaise | 15 min |
-| Day 5 | Lentil and carrot soup with cheese toast | 4 | Remaining whole carrots, remaining cherry tomatoes | 30 min |
-
-Day 3 nut check (Sam): use only fresh vegetables, fruit, and products whose labels show no nuts or traces of nuts (chicken, rice, spices, oil). No almond milk, pesto, opened jars, spreads or ready-made salads. Wash hands, pans and knives first.
+| Day 1 | Creamy tomato pasta with green salad | 4 | Cream cheese, milk, cherry tomatoes, salad leaves | 25 min |
+| Day 2 | Chicken and pepper wraps with skyr sauce | 4 | Red pepper, lettuce, grated carrots, skyr | 30 min |
+| Day 3 | Beef and carrot rice, cucumber-tomato salad, fresh fruit (no nuts) | 5 | Whole carrots, cherry tomatoes, strawberries, oranges | 30 min |
+| Day 4 | Vegetable omelette with bread | 4 | Eggs, green pepper, cherry tomatoes | 20 min |
+| Day 5 | Tuna and sweetcorn rice bowls, yogurt | 4 | Carrots, mayonnaise, Activia yogurt | 25 min |
 
 SHOPPING LIST
-
 Aisle: Fruit and vegetables
 | Item | Estimated price (JOD) |
 |------|-----------------------|
-| Onions, 1 kg | 0.60 |
+| Onions, 1 kg | 0.75 |
 | Garlic | 0.50 |
-| Lemons | 0.50 |
+| Lemons, 500 g | 0.75 |
+| Cucumbers, 1 kg | 0.90 |
 
 Aisle: Meat
 | Item | Estimated price (JOD) |
 |------|-----------------------|
-| Chicken breast, 800 g | 4.50 |
+| Chicken breast, 600 g | 4.00 |
+| Minced beef, 600 g | 6.00 |
 
-Aisle: Dairy and eggs
+Aisle: Grocery
 | Item | Estimated price (JOD) |
 |------|-----------------------|
-| Eggs, 12 | 2.00 |
-| Grated mozzarella, 200 g | 2.00 |
+| Pasta, 500 g | 0.90 |
+| Plain rice, 1 kg (no nut warning) | 1.80 |
+| Tuna, 3 cans | 3.00 |
+| Sweetcorn, 1 can | 0.80 |
 
 Aisle: Bakery
 | Item | Estimated price (JOD) |
 |------|-----------------------|
-| Tortillas, 8 | 1.50 |
-| Sliced bread | 0.80 |
+| Tortilla wraps, 8 | 1.75 |
+| Bread | 0.70 |
 
-Aisle: Dry and canned food
+Aisle: Eggs
 | Item | Estimated price (JOD) |
 |------|-----------------------|
-| Pasta, 500 g | 0.80 |
-| Rice, 1 kg | 1.60 |
-| Red lentils, 500 g | 0.90 |
-| Chopped tomatoes, 2 cans | 1.40 |
-| Tuna, 3 cans | 3.00 |
-| Paprika | 0.70 |
+| Eggs, 12 | 1.75 |
 
-Total: 20.80 JOD
+Total: 23.60 JOD
